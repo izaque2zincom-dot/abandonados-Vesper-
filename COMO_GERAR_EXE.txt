@@ -1,0 +1,16 @@
+COMO GERAR O .EXE PELO CELULAR (GRÁTIS COM GITHUB ACTIONS)
+
+1. Crie uma conta (ou entre) em https://github.com pelo navegador do celular.
+2. Crie um repositório novo (pode ser Public ou Private), por exemplo: abandonados-vesper.
+3. Extraia este ZIP no celular.
+4. No repositório do GitHub, envie os arquivos:
+   - index.html
+   - package.json
+   - main.js
+   - .github/workflows/build-windows.yml
+   (Dica: se o celular não mostrar a pasta oculta ".github" na hora de enviar, toque em "Add file" -> "Create new file", digite ".github/workflows/build-windows.yml" como nome do arquivo e cole o conteúdo dele.)
+5. No GitHub, abra a aba "Actions".
+6. O processo "Build Windows EXE" vai iniciar sozinho (ou toque nele e depois em "Run workflow").
+7. Quando ficar verde (leva ~3 a 5 minutos), toque no build concluído e baixe o arquivo em "Artifacts":
+   Abandonados-Vesper-Windows-EXE
+8. Dentro dele vem o .zip pronto com o "Abandonados Vesper.exe" para você subir direto no itch.io marcando a plataforma Windows!
